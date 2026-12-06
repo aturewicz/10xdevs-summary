@@ -17,7 +17,6 @@
     })();
   </script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2306b6d4'/%3E%3Cstop offset='50%25' stop-color='%23a855f7'/%3E%3Cstop offset='100%25' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='32,3 58,18 58,46 32,61 6,46 6,18' fill='%230a0e1d' stroke='url(%23g)' stroke-width='4'/%3E%3Ctext x='32' y='38' font-family='sans-serif' font-weight='900' font-size='20' fill='%23ffffff' text-anchor='middle' letter-spacing='-1'%3E10x%3C/text%3E%3C/svg%3E" />
-  <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -865,6 +864,8 @@
     html[data-theme="light"] .theme-dock:not(.is-filled) { border-color: rgba(124, 58, 237, 0.35); }
     @keyframes orbitSpin { from { rotate: 0deg; } to { rotate: 360deg; } }
   </style>
+  <!-- Tailwind zbudowany lokalnie (npm run build:css), po własnych stylach jak wcześniej wstrzykiwał go CDN -->
+  <link rel="stylesheet" href="css/tailwind.css" />
 </head>
 <body class="space-bg min-h-screen antialiased selection:bg-purple-500 selection:text-white">
 
