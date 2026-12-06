@@ -915,7 +915,7 @@
               <!-- Ramka z krążącym łukiem; pochyla się 3D za kursorem jak odznaki (klasa badge-card) -->
               <div class="badge-card profile-ring relative" style="--glow: 34, 211, 238; --tilt-max: 9">
                 <div class="profile-inner relative overflow-hidden bg-[#0a0e1d]">
-                  <img src="images/profil.webp" width="800" height="800" fetchpriority="high" decoding="async" alt="Profil 10xDEVS" class="w-full h-auto block object-cover" />
+                  <img src="images/profil.webp" srcset="images/profil-400.webp 400w, images/profil.webp 800w" sizes="(min-width: 640px) 400px, calc(100vw - 6rem)" width="800" height="800" fetchpriority="high" decoding="async" alt="Profil 10xDEVS" class="w-full h-auto block object-cover" />
                   <div class="badge-holo"></div>
                   <div class="badge-shine"></div>
                 </div>
@@ -1137,25 +1137,25 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-[7fr_10fr] gap-4 sm:gap-5 items-start">
-          <div onclick="openLightbox('images/dostrack-showcase/dostrack-card.jpg', 'images/dostrack-showcase/dostrack-card.webp')"
+          <div onclick="openLightbox('images/dostrack-showcase/dostrack-card.webp', 'images/dostrack-showcase/dostrack-card-480.webp', false, this)" data-full="images/dostrack-showcase/dostrack-card.webp"
                class="badge-card group relative rounded-xl overflow-hidden bg-[#090d1a] border border-white/10 hover:shadow-[0_10px_35px_rgba(168,85,247,0.35)] hover:border-purple-400 cursor-pointer">
-            <img src="images/dostrack-showcase/dostrack-card.webp" alt="Dostrack: karta projektu końcowego" width="920" height="1470" loading="lazy" decoding="async" class="w-full h-auto block" />
+            <img src="images/dostrack-showcase/dostrack-card-480.webp" srcset="images/dostrack-showcase/dostrack-card-480.webp 480w, images/dostrack-showcase/dostrack-card.webp 920w" sizes="(min-width: 768px) 40vw, 100vw" alt="Dostrack: karta projektu końcowego" width="920" height="1470" loading="lazy" decoding="async" class="w-full h-auto block" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-3">
               <span class="px-2.5 py-1 rounded bg-black/80 text-[11px] font-hud tracking-wider text-white border border-white/20">POWIĘKSZ 🔍</span>
             </div>
           </div>
 
           <div class="grid gap-4 sm:gap-5">
-            <div onclick="openLightbox('images/dostrack-showcase/dostrack-hero.jpg', 'images/dostrack-showcase/dostrack-hero.webp', true)"
+            <div onclick="openLightbox('images/dostrack-showcase/dostrack-hero.webp', 'images/dostrack-showcase/dostrack-hero-960.webp', true, this)" data-full="images/dostrack-showcase/dostrack-hero.webp"
                  class="badge-card group relative rounded-xl overflow-hidden bg-[#090d1a] border border-white/10 hover:shadow-[0_10px_35px_rgba(34,211,238,0.35)] hover:border-cyan-400 cursor-pointer">
-              <img src="images/dostrack-showcase/dostrack-hero.webp" alt="Dostrack: najważniejsze funkcje i zrzuty aplikacji" width="1920" height="1080" loading="lazy" decoding="async" class="w-full h-auto block" />
+              <img src="images/dostrack-showcase/dostrack-hero-960.webp" srcset="images/dostrack-showcase/dostrack-hero-960.webp 960w, images/dostrack-showcase/dostrack-hero.webp 1920w" sizes="(min-width: 768px) 58vw, 100vw" alt="Dostrack: najważniejsze funkcje i zrzuty aplikacji" width="1920" height="1080" loading="lazy" decoding="async" class="w-full h-auto block" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-3">
                 <span class="px-2.5 py-1 rounded bg-black/80 text-[11px] font-hud tracking-wider text-white border border-white/20">POWIĘKSZ 🔍</span>
               </div>
             </div>
-            <div onclick="openLightbox('images/dostrack-showcase/dostrack-ops.jpg', 'images/dostrack-showcase/dostrack-ops.webp', true)"
+            <div onclick="openLightbox('images/dostrack-showcase/dostrack-ops.webp', 'images/dostrack-showcase/dostrack-ops-960.webp', true, this)" data-full="images/dostrack-showcase/dostrack-ops.webp"
                  class="badge-card group relative rounded-xl overflow-hidden bg-[#090d1a] border border-white/10 hover:shadow-[0_10px_35px_rgba(245,158,11,0.35)] hover:border-amber-400 cursor-pointer">
-              <img src="images/dostrack-showcase/dostrack-ops.webp" alt="Dostrack: testy, pipeline i monitoring produkcji" width="1920" height="1080" loading="lazy" decoding="async" class="w-full h-auto block" />
+              <img src="images/dostrack-showcase/dostrack-ops-960.webp" srcset="images/dostrack-showcase/dostrack-ops-960.webp 960w, images/dostrack-showcase/dostrack-ops.webp 1920w" sizes="(min-width: 768px) 58vw, 100vw" alt="Dostrack: testy, pipeline i monitoring produkcji" width="1920" height="1080" loading="lazy" decoding="async" class="w-full h-auto block" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-3">
                 <span class="px-2.5 py-1 rounded bg-black/80 text-[11px] font-hud tracking-wider text-white border border-white/20">POWIĘKSZ 🔍</span>
               </div>
@@ -1231,7 +1231,7 @@
 
         <!-- Karta certyfikatu 3D -->
         <div id="cert-3d-card" class="cert-3d-card relative rounded-xl overflow-hidden border-2 border-amber-300/70 shadow-[0_25px_70px_rgba(0,0,0,0.85),0_0_40px_rgba(245,158,11,0.3)] cursor-grab active:cursor-grabbing">
-          <img id="cert-img" data-src="images/certificate-preview.webp"
+          <img id="cert-img" data-src="images/certificate-preview.webp" data-srcset="images/certificate-preview-1200.webp 1200w, images/certificate-preview.webp 2000w" sizes="90vw"
                width="2000" height="1414"
                alt="Certyfikat ukończenia 10xDEVS 4.0" 
                draggable="false"
@@ -1346,6 +1346,9 @@
 
     // Zoptymalizowana miniatura WebP: images/1.1.jpg -> images/thumbs/1.1.webp
     const thumbOf = (file) => file.replace('images/', 'images/thumbs/').replace(/\.jpg$/, '.webp');
+    const thumbSmallOf = (file) => thumbOf(file).replace(/\.webp$/, '-320.webp');
+    // Pełna wersja do powiększenia: images/1.1.jpg -> images/full/1.1.webp
+    const fullOf = (file) => file.replace('images/', 'images/full/').replace(/\.jpg$/, '.webp');
 
     // ==========================================
     // TRYB DZIEŃ / NOC: przełącznik z przejściem od lewej do prawej (View Transitions), zapamiętany w localStorage
@@ -1455,9 +1458,9 @@
         section.className = `nav-target relative p-[1px] bg-gradient-to-r ${w.borderClass} hud-frame shadow-[0_0_40px_rgba(0,0,0,0.6)]`;
 
         const cardsHtml = w.cards.map(card => `
-          <div onclick="openLightbox('${card.file}', '${thumbOf(card.file)}', false, this)" style="--glow: ${glow}"
+          <div onclick="openLightbox('${fullOf(card.file)}', '${thumbOf(card.file)}', false, this)" data-full="${fullOf(card.file)}" style="--glow: ${glow}"
                class="badge-card group relative rounded-xl overflow-hidden bg-[#090d1a] border border-white/10 cursor-pointer">
-            <img src="${thumbOf(card.file)}" alt="${card.label}" width="480" height="767" loading="lazy" decoding="async" class="w-full h-auto block" />
+            <img src="${thumbOf(card.file)}" srcset="${thumbSmallOf(card.file)} 320w, ${thumbOf(card.file)} 480w" sizes="(min-width: 1024px) 18vw, (min-width: 640px) 31vw, 48vw" alt="${card.label}" width="480" height="767" loading="lazy" decoding="async" class="w-full h-auto block" />
             <div class="badge-holo"></div>
             <div class="badge-shine"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-3">
@@ -1615,6 +1618,17 @@
       if (e.animationName === 'badgeShine') lightboxCard.classList.remove('is-entering');
     });
 
+    // Pełne wersje pobieramy już przy najechaniu / dotknięciu, zanim padnie klik
+    const fullCache = new Map();
+    function preloadFull(src) {
+      if (!fullCache.has(src)) { const img = new Image(); img.decoding = 'async'; img.src = src; fullCache.set(src, img); }
+      return fullCache.get(src);
+    }
+    ['pointerover', 'touchstart', 'focusin'].forEach(type => document.addEventListener(type, (e) => {
+      const el = e.target.closest?.('[data-full]');
+      if (el) preloadFull(el.dataset.full);
+    }, { passive: true }));
+
     function openLightbox(src, thumb, wide = false, origin = null) {
       // Szerokie grafiki (16:9) dostają szersze okno niż pionowe odznaki
       lightboxFrame.classList.toggle('max-w-lg', !wide);
@@ -1631,11 +1645,13 @@
       lightboxCard.classList.remove('is-entering');
       void lightboxCard.offsetWidth;
       lightboxCard.classList.add('is-entering');
-      // Najpierw miniatura (jest już w cache), potem podmiana na pełną rozdzielczość
-      lightboxImg.src = thumb || src;
-      const full = new Image();
-      full.onload = () => { if (lightboxImg.src.endsWith(thumb)) lightboxImg.src = src; };
-      full.src = src;
+      // Najpierw miniatura, którą przeglądarka już pobrała (currentSrc uwzględnia srcset),
+      // potem podmiana na pełną rozdzielczość, gdy tylko się załaduje
+      const shown = origin?.querySelector('img')?.currentSrc || thumb || src;
+      lightboxImg.src = shown;
+      const full = preloadFull(src);
+      const swap = () => { if (lightboxImg.src === shown) lightboxImg.src = src; };
+      if (full.complete && full.naturalWidth) swap(); else full.addEventListener('load', swap, { once: true });
       lightbox.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
     }
@@ -1735,7 +1751,7 @@
       buildAmbientParticles();
       // Certyfikat ładowany dopiero przy pierwszym otwarciu modalu
       const certImg = document.getElementById('cert-img');
-      if (!certImg.src) certImg.src = certImg.dataset.src;
+      if (!certImg.src) { certImg.srcset = certImg.dataset.srcset; certImg.src = certImg.dataset.src; }
       certModal.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
 
